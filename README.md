@@ -1,7 +1,9 @@
 
 <p align="center">
-<img src="https://file.garden/ad5gQNfoF0kAW8gS/sukugo" width="400">
- 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Satisfy&size=26&duration=5100&pause=10000&color=303E47&center=true&vCenter=true&multiline=true&width=435&lines=I+dream+of" alt="Typing SVG" /></a>
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Satisfy&size=24&duration=6310&pause=10000&color=4C4E4D&center=true&vCenter=true&multiline=true&width=435&height=46&lines=holding+you+hand+darling" alt="Typing SVG" /></a>
+
 <p align="center">
 
  <div align="center">
