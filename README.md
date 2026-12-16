@@ -38,3 +38,11 @@
 <a href="https://github.com/KANDYGUTZ"> vivian</a>
 .
 <a href="https://github.com/suguruberry"> ben</a>
+
+</details>
+<p align="center">
+  <sub> 
+   <a href="https://parasiteinlove.atabook.org"> 新book</a>
+   <a href="https://rentry.co/mentalvacation"> rentry</a>
+  </sub>
+</p>
